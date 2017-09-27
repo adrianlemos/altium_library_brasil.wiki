@@ -1,0 +1,1 @@
+Para modificar a biblioteca e fazer a inclusão de seus componentes basta seguir as seguintes passos.
