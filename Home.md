@@ -8,4 +8,4 @@
 
 ## [Como Incluir o 3D no footprint.](https://github.com/adrianlemos/altium_library_brasil/wiki/Como-Incluir-o-3D-no-footprint.)
 
-## [Lista de Links dos Componentes 3D.](https://github.com/adrianlemos/altium_library_brasil/wiki/Lista-de-Links-dos-Componentes-3D.)
+## [Lista de Links dos Componentes 3D.](https://github.com/adrianlemos/altium_library_brasil/wiki/Lista-de-Links-dos-Componentes-3D)
