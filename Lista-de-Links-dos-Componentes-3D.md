@@ -1,10 +1,10 @@
 ## Conectores
 
-# Microcontroladores
+## Microcontroladores
 
-# Módulos
+## Módulos
 
-# Componentes Passivos
+## Componentes Passivos
 
-# Componentes Semicondutores
+## Componentes Semicondutores
 
