@@ -7,3 +7,5 @@
 ## [Como modificar a enviar as modificações.](https://github.com/adrianlemos/altium_library_brasil/wiki/Como-modificar-a-enviar-as-modifica%C3%A7%C3%B5es.)
 
 ## [Como Incluir o 3D no footprint.](https://github.com/adrianlemos/altium_library_brasil/wiki/Como-Incluir-o-3D-no-footprint.)
+
+## [Lista de Links dos Componentes 3D.](https://github.com/adrianlemos/altium_library_brasil/wiki/Lista-de-Links-dos-Componentes-3D.)
