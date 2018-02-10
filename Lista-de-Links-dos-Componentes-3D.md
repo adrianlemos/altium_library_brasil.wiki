@@ -1,13 +1,36 @@
 ## Conectores
+***
+#####
+#####
+***
+#####
+#####
 
 ## Microcontroladores
+***
+#####
+#####
+***
+#####
+#####
 
 ## Módulos
+***
+#####
+#####
+***
+#####
+#####
 
 ## Componentes Passivos
+***
+##### [Capacitor Tantalum CaseB](https://www.3dcontentcentral.com/secure/Download-Partner-Model.aspx?partner=TraceParts&name=Capacitor+Tantalum+T491+Case+B+6V+100uF&lang=en&catalogid=7433&id=743006&parturl=https%3a%2f%2fwww.tracepartsonline.net%2fws%2f3dcc%2fproduct.aspx%3ffwsid%3d3DCC%26product%3d10-07092016-113513%26htb%3d1%26lang%3den)
+#####Criado por: RS Components
+***
+#####
+#####
 
 ## Componentes Semicondutores
-
 ##### [DIP 6 - PTH](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=356181).
 ##### Criado por: Wagner Bernardo 
 ***
@@ -22,3 +45,27 @@
 ***
 ##### [SOIC8](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=291988).
 ##### Criado por: Ryan Rutledge 
+***
+##### 
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
