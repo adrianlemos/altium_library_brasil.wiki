@@ -49,8 +49,8 @@
 ##### [DO214AC](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=412578)
 ##### Criado por: Leszek Madej 
 ***
-#####
-#####
+##### [SOD80C MINIMELF](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=543401)
+##### Criado por: M Salim GULLUCE 
 ***
 #####
 #####
