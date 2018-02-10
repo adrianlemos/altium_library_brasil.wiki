@@ -46,8 +46,8 @@
 ##### [SOIC8](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=291988).
 ##### Criado por: Ryan Rutledge 
 ***
-##### 
-#####
+##### [DO214AC](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=412578)
+##### Criado por: Leszek Madej 
 ***
 #####
 #####
