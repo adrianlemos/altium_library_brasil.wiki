@@ -19,8 +19,12 @@
 ##### [ESP32](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=808911)
 ##### Criado por: SAIRUS >>> 
 ***
-#####
-##### 
+##### [Arduino Pro Mini](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=681419)
+##### Criado Por: Renato Alonso Hurtado Medina
+***
+##### [Rele MA1RC2 Ultraminiatura](asas)
+#####Criado Por: Adrian Lemos
+*** 
 
 ## Componentes Passivos
 ***
