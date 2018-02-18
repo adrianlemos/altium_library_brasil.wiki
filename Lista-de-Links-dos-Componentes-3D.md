@@ -23,8 +23,11 @@
 ##### Criado Por: Renato Alonso Hurtado Medina
 ***
 ##### [Rele MA1RC2 Ultraminiatura](asas)
-#####Criado Por: Adrian Lemos
+##### Criado Por: Adrian Lemos
 *** 
+##### [ESP12F](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=627806)
+##### Criado por: Arild Ness 
+***
 
 ## Componentes Passivos
 ***
