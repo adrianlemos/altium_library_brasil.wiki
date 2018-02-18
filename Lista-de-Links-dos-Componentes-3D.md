@@ -16,11 +16,11 @@
 
 ## Módulos
 ***
-#####
-#####
+##### [ESP32](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=808911)
+##### Criado por: SAIRUS >>> 
 ***
 #####
-#####
+##### 
 
 ## Componentes Passivos
 ***
