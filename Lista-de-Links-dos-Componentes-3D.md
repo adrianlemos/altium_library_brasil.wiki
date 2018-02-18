@@ -59,11 +59,11 @@
 ##### [SOD80C MINIMELF](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=543401)
 ##### Criado por: M Salim GULLUCE 
 ***
-#####
-#####
+##### [Led 0805](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=721406)
+##### Criado por: 伟 肖 
 ***
-#####
-#####
+##### [LED 1206](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=494038)
+##### Criado por: Dmitry Romanov 
 ***
 #####
 #####
