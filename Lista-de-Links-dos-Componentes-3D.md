@@ -1,7 +1,7 @@
 ## Conectores
 ***
-#####
-#####
+##### [Conector KK 2 Vias 180º](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=353875)
+##### Criado por: Carlos Felipe Huerta Montero 
 ***
 #####
 #####
