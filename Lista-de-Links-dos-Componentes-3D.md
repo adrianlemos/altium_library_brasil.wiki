@@ -3,16 +3,16 @@
 ##### [Conector KK 2 Vias 180º](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=353875)
 ##### Criado por: Carlos Felipe Huerta Montero 
 ***
-#####
+##### 
 #####
 
 ## Microcontroladores
 ***
-#####
-#####
+##### [ATmega328-AU](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=816983)
+##### Criado por: khoirul abdulloh 
 ***
-#####
-#####
+##### [Atmega328- PU](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=700996)
+##### Criado por: Paul Blake 
 
 ## Módulos
 ***
