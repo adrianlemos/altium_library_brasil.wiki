@@ -12,7 +12,13 @@
 ##### Criado por: khoirul abdulloh 
 ***
 ##### [Atmega328- PU](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=700996)
-##### Criado por: Paul Blake 
+##### Criado por: Paul Blake
+***
+##### [PIC16F628A](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=171050)
+##### Criado Por: James Crowley 
+***
+#####
+##### 
 
 ## Módulos
 ***
