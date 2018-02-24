@@ -99,8 +99,8 @@
 ##### [Led 5mm Vermelho](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=444662)
 ##### Criado Por: Johnny Đàm 
 ***
-#####
-#####
+##### [Diodo DO214AC](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=816990)
+##### Criado por: khoirul abdulloh 
 ***
 #####
 #####
