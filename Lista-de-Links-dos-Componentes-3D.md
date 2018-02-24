@@ -102,9 +102,9 @@
 ##### [Diodo DO214AC](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=816990)
 ##### Criado por: khoirul abdulloh 
 ***
-#####
-#####
+##### [TO-220-5](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=288326)
+##### Criado por: Lefteris Kororos 
 ***
-#####
-#####
+##### [TO-220-5 90º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=231070)
+##### Criado por: Adilson Medeiros 
 
