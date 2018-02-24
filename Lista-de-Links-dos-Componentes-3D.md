@@ -43,8 +43,8 @@
 ##### [Cristal HC49S](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=421201)
 ##### Criado por: Ryan Rutledge 
 ***
-#####
-#####
+##### [Indutor Carretel 10mm x 12mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=231012)
+##### Criado por: Adilson Medeiros 
 
 
 ## Componentes Semicondutores
