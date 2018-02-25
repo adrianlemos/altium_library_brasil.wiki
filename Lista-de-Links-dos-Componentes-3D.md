@@ -65,7 +65,26 @@
 ##### Criado por: Jasmin Goupil 
 ***
 ##### [Capacitor Eletrolitico 12.5x20x5.08](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=792762)
-##### Criado por: Nathalie Beimler 
+##### Criado por: Nathalie Beimler
+***
+##### [Capacitor Eletrolitico 12.5x25x5.08mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=552618)
+##### Criado por: M Salim GULLUCE 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+
 
 
 ## Componentes Semicondutores
