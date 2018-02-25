@@ -73,8 +73,8 @@
 ##### [Capacitor Eletrolitc 16x20x5.08](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=793121)
 ##### Criado por: Nathalie Beimler 
 ***
-##### 
-##### 
+##### [Capacitor Eletrolitico 16x25x7.62mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=793125)
+##### Criado por: Nathalie Beimler 
 ***
 ##### 
 ##### 
