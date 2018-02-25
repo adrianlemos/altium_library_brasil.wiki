@@ -45,6 +45,9 @@
 ***
 ##### [Indutor Carretel 10mm x 12mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=231012)
 ##### Criado por: Adilson Medeiros 
+***
+##### [Capacitor Eletrolitico 5x11x2mm](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=120424)
+##### Criado por: Jasmin Goupil 
 
 
 ## Componentes Semicondutores
