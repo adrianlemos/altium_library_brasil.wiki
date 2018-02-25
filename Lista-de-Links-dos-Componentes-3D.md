@@ -3,8 +3,14 @@
 ##### [Conector KK 2 Vias 180º](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=353875)
 ##### Criado por: Carlos Felipe Huerta Montero 
 ***
+##### [Conector Header 2x5 180º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=663356)
+##### Criado por: Adlen BENDALI BRAHAM 
+***
+##### [Conector Header 2x5 90º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=207526)
+##### Criado por: Mannus Wieringa
+***
 ##### 
-#####
+##### 
 
 ## Microcontroladores
 
