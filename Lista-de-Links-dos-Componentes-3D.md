@@ -47,7 +47,25 @@
 ##### Criado por: Adilson Medeiros 
 ***
 ##### [Capacitor Eletrolitico 5x11x2mm](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=120424)
-##### Criado por: Jasmin Goupil 
+##### Criado por: Jasmin Goupil
+***
+##### [Capacitor Eletrolitico 4x5x1.6mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=540739)
+##### Criado por: Alex Malcev 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+#####  
+***
+##### 
+#####  
+***
+##### 
+#####  
 
 
 ## Componentes Semicondutores
