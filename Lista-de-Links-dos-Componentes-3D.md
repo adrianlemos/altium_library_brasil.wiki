@@ -52,8 +52,8 @@
 ##### [Capacitor Eletrolitico 4x5x1.6mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=540739)
 ##### Criado por: Alex Malcev 
 ***
-##### 
-##### 
+##### [Capacitor Eletrolitico 6,3x11x2.54mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=120426)
+##### Criado por: Jasmin Goupil 
 ***
 ##### 
 ##### 
