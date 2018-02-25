@@ -1,13 +1,13 @@
 ## Conectores
-***
+
 ##### [Conector KK 2 Vias 180º](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=353875)
 ##### Criado por: Carlos Felipe Huerta Montero 
-*****
+***
 ##### 
 #####
 
 ## Microcontroladores
-***
+
 ##### [ATmega328-AU](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=816983)
 ##### Criado por: khoirul abdulloh 
 ***
@@ -21,7 +21,7 @@
 ##### 
 
 ## Módulos
-***
+
 ##### [ESP32](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=808911)
 ##### Criado por: SAIRUS >>> 
 ***
@@ -36,7 +36,7 @@
 ***
 
 ## Componentes Passivos
-***
+
 ##### [Capacitor Tantalum CaseB](https://www.3dcontentcentral.com/secure/Download-Partner-Model.aspx?partner=TraceParts&name=Capacitor+Tantalum+T491+Case+B+6V+100uF&lang=en&catalogid=7433&id=743006&parturl=https%3a%2f%2fwww.tracepartsonline.net%2fws%2f3dcc%2fproduct.aspx%3ffwsid%3d3DCC%26product%3d10-07092016-113513%26htb%3d1%26lang%3den)
 ##### Criado por: RS Components
 ***
