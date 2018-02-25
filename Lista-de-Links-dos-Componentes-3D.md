@@ -127,5 +127,36 @@
 ##### Criado por: Lefteris Kororos 
 ***
 ##### [TO-220-5 90º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=231070)
-##### Criado por: Adilson Medeiros 
+##### Criado por: Adilson Medeiros
+***
+##### [TO-220 - 90º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=1023&id=140)
+##### Criado por: CircuitWorks
+***
+##### [TO-220 generico](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=806729)
+##### Criado por: Mark Ross 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+***
+##### 
+##### 
+ 
 
