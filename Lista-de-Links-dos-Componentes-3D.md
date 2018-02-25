@@ -79,11 +79,11 @@
 ##### [Capacitor Eletrolitico 16x31.5x7.62mm](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=793132)
 ##### Criado por: Nathalie Beimler 
 ***
-##### 
-##### 
+##### [Capacitor 0402](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=537319)
+##### Criado por: Denis Zaikin 
 ***
-##### 
-##### 
+##### [Resistor 0402](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=537320)
+##### Criado por: Denis Zaikin 
 
 
 
