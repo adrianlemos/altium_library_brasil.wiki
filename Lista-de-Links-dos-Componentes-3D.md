@@ -90,7 +90,9 @@
 ***
 ##### [Resistor 0402](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=537320)
 ##### Criado por: Denis Zaikin 
-
+***
+##### [Capacitor Ceramico](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=356043)
+##### Criado por: Kleber Gouveia
 
 
 ## Componentes Semicondutores
