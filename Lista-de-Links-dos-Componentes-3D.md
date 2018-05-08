@@ -162,8 +162,8 @@
 ##### [TO-220 generico](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=806729)
 ##### Criado por: Mark Ross 
 ***
-##### 
-##### 
+##### [HALL SENSOR DIP](https://www.3dcontentcentral.com/download-model.aspx?catalogid=1023&id=165)
+##### Criado por: CircuitWorks
 ***
 ##### 
 ##### 
