@@ -9,8 +9,27 @@
 ##### [Conector Header 2x5 90º](https://www.3dcontentcentral.com/secure/download-model.aspx?catalogid=171&id=207526)
 ##### Criado por: Mannus Wieringa
 ***
-##### 
-##### 
+##### [Conector KRE 2 Vias](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=807084)
+##### Criado por: Johnny Đàm 
+***
+##### [Conector KRE 3 vias](https://www.3dcontentcentral.com/download-model.aspx?catalogid=171&id=807086)
+##### Criado por: Johnny Đàm 
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+***
+#####
+#####
+
 
 ## Microcontroladores
 
